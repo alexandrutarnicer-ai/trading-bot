@@ -667,7 +667,8 @@
     "2026-11-27|DE40|armed": true,
     "2026-11-27|DE40@new_york|armed": true,
     "2026-11-27|DE40": [
-      "entry"
+      "entry",
+      "closed"
     ],
     "2026-11-27|DE40|size": {
       "lots": 0.1,
@@ -681,6 +682,41 @@
       "policy_source": "market",
       "currency": "USD",
       "capital": 271.05
+    },
+    "2026-11-27|US500": [
+      "entry",
+      "closed"
+    ],
+    "2026-11-27|DE40@new_york": [
+      "entry",
+      "closed"
+    ],
+    "2026-11-27|DE40@new_york|placed": "yes",
+    "2026-11-27|US500|size": {
+      "lots": 0.1,
+      "risk_money": 5.975,
+      "target_money": 2.7152,
+      "raw_lots": 0.045443,
+      "at_min_lot": true,
+      "capped_max": false,
+      "ratio": 2.201,
+      "reason": null,
+      "policy_source": "global",
+      "currency": "USD",
+      "capital": 271.52
+    },
+    "2026-11-27|DE40@new_york|size": {
+      "lots": 0.1,
+      "risk_money": 5.5547,
+      "target_money": 2.7152,
+      "raw_lots": 0.048881,
+      "at_min_lot": true,
+      "capped_max": false,
+      "ratio": 2.046,
+      "reason": null,
+      "policy_source": "market",
+      "currency": "USD",
+      "capital": 271.52
     }
   }
 }
