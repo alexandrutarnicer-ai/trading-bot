@@ -681,6 +681,24 @@
       "policy_source": "market",
       "currency": "USD",
       "capital": 271.05
+    },
+    "2026-11-30|DE40@new_york|armed": true,
+    "2026-11-30|DE40": [
+      "entry",
+      "closed"
+    ],
+    "2026-11-30|DE40|size": {
+      "lots": 0.1,
+      "risk_money": 7.6714,
+      "target_money": 2.8506,
+      "raw_lots": 0.037159,
+      "at_min_lot": true,
+      "capped_max": false,
+      "ratio": 2.691,
+      "reason": null,
+      "policy_source": "market",
+      "currency": "USD",
+      "capital": 285.06
     }
   }
 }
